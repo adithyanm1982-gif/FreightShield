@@ -171,4 +171,4 @@ To preserve operational integrity and intellectual property, proprietary cryptog
 
 ## 📄 License
 
-This project is shared for educational, research, and portfolio demonstration purposes.
+This project is made available only for educational, research, and project purposes. All rights to the original work remain with the authors.
